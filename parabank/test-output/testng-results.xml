@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="9" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-21T13:22:50 IST" name="Suite" finished-at="2025-08-21T13:24:44 IST" duration-ms="114505">
+    <groups>
+      <group name="regression">
+        <method signature="ParaBankTestingBoth.RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" name="RegisterNewUser" class="tests.ParaBankTestingBoth"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="ParaBankTestingBoth.Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" name="Login" class="tests.ParaBankTestingBoth"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-08-21T13:22:50 IST" name="Smoke Tests" finished-at="2025-08-21T13:24:44 IST" duration-ms="114505">
+      <class name="tests.ParaBankTestingBoth">
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String,java.lang.String)[pri:0, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:22:52 IST" name="LaunchBrowser" finished-at="2025-08-21T13:23:28 IST" duration-ms="36077" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://parabank.parasoft.com/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:23:33 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:23:44 IST" duration-ms="11049" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sai1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Mallavarapu]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kandukur Street]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kandukur]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[AP]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[523105]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9876543210]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[123456789]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[SaiSundar101]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[sai@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:23:44 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:23:57 IST" duration-ms="12606" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Prabal2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Ghosh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Gurap]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kolkata]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[WB]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[712303]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9123456780]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[987654321]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Ghosh102]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[prabal@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:23:57 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:24:11 IST" duration-ms="14174" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Abhas3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Mittal]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Shastri Nagar]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Meerut]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[UP]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[250004.0]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9.758302001E9]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[1.59753462E8]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Abhas103]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[abhas@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="RegisterNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:24:11 IST" name="RegisterNewUser" data-provider="registerData" finished-at="2025-08-21T13:24:22 IST" duration-ms="11038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bhagya4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Shri]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Nehru Nagar]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Nashik]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[MH]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[122333.0]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[7.894561237E9]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[4.57891231E8]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Bhagya104]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[bhagya@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterNewUser -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:24:23 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:24:29 IST" duration-ms="6337" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SaiSundar101]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sai@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:24:29 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:24:33 IST" duration-ms="3906" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ghosh102]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[prabal@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:24:33 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:24:37 IST" duration-ms="4186" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Abhas103]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[abhas@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login(java.lang.String,java.lang.String)[pri:2, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:24:37 IST" name="Login" data-provider="logInTestData" finished-at="2025-08-21T13:24:43 IST" duration-ms="5274" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bhagya104]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bhagya@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.ParaBankTestingBoth@350ec41e]" started-at="2025-08-21T13:24:43 IST" name="afterClass" finished-at="2025-08-21T13:24:44 IST" duration-ms="1794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- tests.ParaBankTestingBoth -->
+    </test> <!-- Smoke Tests -->
+  </suite> <!-- Suite -->
+</testng-results>
